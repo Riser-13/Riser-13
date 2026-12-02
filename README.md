@@ -21,12 +21,12 @@
 ### 1. Spares Quality Assurance with AI (Tata Steel — SNTI)
 - Developed an AI-driven solution focused on improving spare parts quality assurance during vocational training / summer internship at **Tata Steel (SNTI)**.
 - Applied data and machine learning concepts to support inspection and quality workflows.
-- *Repo / Notes:* `[Add link or keep as training highlight]`
+- *Repo / Notes:* `[https://drive.google.com/file/d/1rP638xPltNBJsUBuMlCmCFJU7HQOU9UA/view?usp=drivesdk]`
 
 ### 2. Library Management System (Java, JDBC & MySQL)
 - Built a console-based Library Management System using Object-Oriented Programming in Java connected to a `library_management` MySQL database (`books` and `members` tables) via JDBC.
 - Supports structured record management and persistent SQL storage.
-- *Repo:* `[https://github.com/Riser-13/<your-library-repo>]`
+- *Repo:* `[https://github.com/Riser-13/library-management-system]`
 
 ### 3. Python File Sorter CLI
 - Command-line utility built with Python's standard library (`argparse`, `pathlib`, `shutil`) that organizes files into category folders by extension, with `--dry-run` preview mode, `-o` / `--output` target directory support, duplicate filename handling, `unittest` coverage, and GitHub Actions CI.
